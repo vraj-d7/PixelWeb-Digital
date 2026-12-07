@@ -30,8 +30,7 @@ export const site = {
 	// e.g. 'https://formspree.io/f/abcdwxyz'. Until then the form opens the visitor's email app.
 	formEndpoint: '',
 
-	// Shown with a live clock in the footer. timeZone must be an IANA name, e.g. 'Asia/Kolkata'.
-	city: 'Anand, IN',
+	// Time zone for the live clocks and the online/offline status. Must be an IANA name, e.g. 'Asia/Kolkata'.
 	timeZone: 'Asia/Kolkata',
 
 	// Pin on the pixel map of India on the Contact page. TODO: set to your city.

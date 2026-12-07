@@ -20,7 +20,6 @@ export const values = [
 // Typed out line by line in the terminal card at the top of the page.
 export const terminal: [string, string][] = [
 	['whoami', site.name],
-	['location', site.city],
 	['founded', '2026'], // TODO: check
 	['loves', 'fast sites, clean code, lime green'],
 	['status', 'taking_new_projects'],

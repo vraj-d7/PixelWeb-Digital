@@ -200,12 +200,12 @@ const faq = [
 				</div>
 			</div>
 			<figure class="map" data-map data-reveal>
-				<svg viewBox={`0 0 ${mapW} ${mapH}`} role="img" aria-label={`Pixel map of India with a pin on ${site.city}`}>
+				<svg viewBox={`0 0 ${mapW} ${mapH}`} role="img" aria-label="Pixel map of India">
 					{cells.map((c) => <rect x={c.x + 0.12} y={c.y + 0.12} width="0.76" height="0.76" style={`--d:${(c.d * 0.035).toFixed(2)}s`} />)}
 					<rect class="pin-pulse" x={Math.floor(pin.x) - 0.5} y={Math.floor(pin.y) - 0.5} width="2" height="2" />
 					<rect class="pin" x={Math.floor(pin.x) + 0.05} y={Math.floor(pin.y) + 0.05} width="0.9" height="0.9" />
 				</svg>
-				<figcaption class="note">&gt; based in <span>{site.city}</span> · working with clients everywhere</figcaption>
+				<figcaption class="note">&gt; based in <span>India</span> · working with clients everywhere</figcaption>
 			</figure>
 		</div>
 	</section>
