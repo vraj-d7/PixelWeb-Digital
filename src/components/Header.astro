@@ -2,7 +2,7 @@
 import Logo from './Logo.astro';
 import Icon from './Icon.astro';
 import { getImage } from 'astro:assets';
-import { nav, services, site } from '../data/site';
+import { nav, services, site, whatsappHref } from '../data/site';
 import { serviceExtras } from '../data/services';
 
 const path = Astro.url.pathname.replace(/\/?$/, '/');
@@ -102,6 +102,7 @@ const commands = [
 			<span class="mm-status" data-availability data-tz={site.timeZone} data-days={site.hours.days.join(',')} data-open={site.hours.open} data-close={site.hours.close}><i aria-hidden="true"></i><span data-avail-text></span></span>
 			<a class="icon-link" href={`mailto:${site.email}`} aria-label={`Email: ${site.email}`}><Icon name="mail" size={18} />{site.email}</a>
 			<a class="icon-link" href={site.instagram.href} target="_blank" rel="noopener" aria-label={`Instagram: ${site.instagram.handle}`}><Icon name="instagram" size={18} />{site.instagram.handle}</a>
+			{whatsappHref && <a class="icon-link" href={whatsappHref} target="_blank" rel="noopener" aria-label="WhatsApp: +91 99045 48472"><Icon name="chat" size={18} />WhatsApp</a>}
 			<span>local time · <span data-mm-clock data-tz={site.timeZone}>--:--</span></span>
 		</div>
 	</div>

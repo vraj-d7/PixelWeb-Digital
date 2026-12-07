@@ -42,7 +42,7 @@ const socials = ([
 			<div class="talk-links">
 				<a class="icon-link" href={`mailto:${site.email}`} aria-label={`Email: ${site.email}`}><Icon name="mail" size={18} />{site.email}</a>
 				<a class="icon-link" href={site.instagram.href} target="_blank" rel="noopener" aria-label={`Instagram: ${site.instagram.handle}`}><Icon name="instagram" size={18} />{site.instagram.handle}</a>
-				{whatsappHref && <a href={whatsappHref} target="_blank" rel="noopener">WhatsApp</a>}
+				{whatsappHref && <a class="icon-link" href={whatsappHref} target="_blank" rel="noopener" aria-label="WhatsApp: +91 99045 48472"><Icon name="chat" size={18} />WhatsApp</a>}
 			</div>
 		</div>
 
@@ -72,7 +72,7 @@ const socials = ([
 				<ul>
 					<li><a class="icon-link" href={site.instagram.href} target="_blank" rel="noopener" aria-label={`Instagram: ${site.instagram.handle}`}><Icon name="instagram" size={18} />{site.instagram.handle}</a></li>
 					<li><a class="icon-link" href={`mailto:${site.email}`} aria-label={`Email: ${site.email}`}><Icon name="mail" size={18} />{site.email}</a></li>
-					{whatsappHref && <li><a href={whatsappHref} target="_blank" rel="noopener">WhatsApp</a></li>}
+					{whatsappHref && <li><a class="icon-link" href={whatsappHref} target="_blank" rel="noopener" aria-label="WhatsApp: +91 99045 48472"><Icon name="chat" size={18} />WhatsApp</a></li>}
 					<li><a href="/contact/">Contact form</a></li>
 				</ul>
 			</details>

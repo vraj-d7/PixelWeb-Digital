@@ -23,8 +23,8 @@ export const site = {
 
 	email: 'pixelweb.digi@gmail.com',
 
-	// TODO: replace with the real WhatsApp number, digits only with country code (e.g. 919876543210).
-	whatsapp: '',
+	// WhatsApp number, digits only with country code (+91 99045 48472).
+	whatsapp: '919904548472',
 
 	// TODO: create a free form at https://formspree.io and paste its endpoint here,
 	// e.g. 'https://formspree.io/f/abcdwxyz'. Until then the form opens the visitor's email app.
