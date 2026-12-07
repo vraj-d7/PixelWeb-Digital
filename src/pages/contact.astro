@@ -35,16 +35,13 @@ const faq = [
 ];
 ---
 <Layout title="Contact" description="Get a free, no-obligation consultation for your new website. DM PixelWeb Digital on Instagram, send a message or email us.">
-	<!-- Intro + availability -->
+	<!-- Intro -->
 	<section class="section intro-sec">
 		<div class="wrap stack">
 			<p class="kicker">let's work together</p>
 			<h1 data-split>Ready to go <span class="accent">online?</span></h1>
 			<p class="lead" data-reveal>Answer a few quick questions and we'll get back to you within one working day.</p>
 			<div class="trust" data-reveal>
-				<p class="avail" data-availability data-tz={site.timeZone} data-days={site.hours.days.join(',')} data-open={site.hours.open} data-close={site.hours.close}>
-					<i class="avail-dot" aria-hidden="true"></i><span data-avail-text>Replies within one working day</span>
-				</p>
 				<p class="note">free consultation · no obligation</p>
 			</div>
 		</div>
@@ -365,7 +362,6 @@ const faq = [
 		}
 	});
 
-	// The "online now / back at ..." badge is updated by src/scripts/availability.ts (started from the header).
 
 	/* ---------- copy email ---------- */
 	const toast = document.querySelector<HTMLElement>('[data-toast]')!;
@@ -392,10 +388,6 @@ const faq = [
 <style>
 	.intro-sec { padding-bottom: 2.5rem; }
 	.trust { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; }
-	.avail { display: inline-flex; align-items: center; gap: 0.6rem; border: 1px solid var(--line); border-radius: 999px; padding: 0.5rem 1rem; font-weight: 500; }
-	.avail-dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--fg-3); }
-	.avail.is-open .avail-dot { background: var(--accent); box-shadow: 0 0 0 0 rgb(163 230 53 / 0.6); animation: ping 1.6s infinite; }
-	@keyframes ping { 70% { box-shadow: 0 0 0 8px rgb(163 230 53 / 0); } 100% { box-shadow: 0 0 0 0 rgb(163 230 53 / 0); } }
 
 	/* Form + brief layout */
 	.form-grid { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 1.25rem; align-items: start; }
