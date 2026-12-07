@@ -41,7 +41,7 @@ const socials = ([
 			</a>
 			<div class="talk-links">
 				<a href={`mailto:${site.email}`}>{site.email}</a>
-				<a href={site.instagram.href} target="_blank" rel="noopener">{site.instagram.handle}</a>
+				<a class="ig-link" href={site.instagram.href} target="_blank" rel="noopener" aria-label={`Instagram: ${site.instagram.handle}`}><Icon name="instagram" size={18} />{site.instagram.handle}</a>
 				{whatsappHref && <a href={whatsappHref} target="_blank" rel="noopener">WhatsApp</a>}
 			</div>
 		</div>
@@ -70,7 +70,7 @@ const socials = ([
 			<details class="fcol" open data-fcol>
 				<summary class="kicker">say hello</summary>
 				<ul>
-					<li><a href={site.instagram.href} target="_blank" rel="noopener">{site.instagram.handle}</a></li>
+					<li><a class="ig-link" href={site.instagram.href} target="_blank" rel="noopener" aria-label={`Instagram: ${site.instagram.handle}`}><Icon name="instagram" size={18} />{site.instagram.handle}</a></li>
 					<li><a href={`mailto:${site.email}`}>{site.email}</a></li>
 					{whatsappHref && <li><a href={whatsappHref} target="_blank" rel="noopener">WhatsApp</a></li>}
 					<li><a href="/contact/">Contact form</a></li>
@@ -152,6 +152,9 @@ const socials = ([
 	.talk-links a { position: relative; transition: color 0.2s; overflow-wrap: anywhere; }
 	.talk-links a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -2px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform 0.35s; }
 	.talk-links a:hover { color: var(--accent); }
+	/* Instagram logo in front of the handle */
+	.ig-link { display: inline-flex; align-items: center; gap: 0.45rem; }
+	.ig-link :global(svg) { flex: none; color: var(--accent); }
 	.talk-links a:hover::after { transform: scaleX(1); transform-origin: left; }
 
 	/* Columns */
@@ -213,6 +216,7 @@ const socials = ([
 		.fcol[open] summary::after { transform: rotate(45deg); }
 		.fcol ul { margin: 0 0 1.25rem; gap: 0; }
 		.fcol ul a { display: block; padding: 0.6rem 0; }
+		.fcol ul a.ig-link { display: flex; }
 		.bar { justify-content: flex-start; gap: 0.85rem 1.5rem; }
 		.to-top { margin-left: auto; width: 3rem; height: 3rem; }
 		.giant-wrap { margin-top: 2rem; }

@@ -101,7 +101,7 @@ const commands = [
 		<div class="mm-foot note">
 			<span class="mm-status" data-availability data-tz={site.timeZone} data-days={site.hours.days.join(',')} data-open={site.hours.open} data-close={site.hours.close}><i aria-hidden="true"></i><span data-avail-text></span></span>
 			<a href={`mailto:${site.email}`}>{site.email}</a>
-			<a href={site.instagram.href} target="_blank" rel="noopener">{site.instagram.handle}</a>
+			<a class="ig-link" href={site.instagram.href} target="_blank" rel="noopener" aria-label={`Instagram: ${site.instagram.handle}`}><Icon name="instagram" size={18} />{site.instagram.handle}</a>
 			<span>{site.city} · <span data-mm-clock data-tz={site.timeZone}>--:--</span></span>
 		</div>
 	</div>
@@ -441,6 +441,8 @@ const commands = [
 	.mm-cta { justify-self: start; }
 	.mm-foot { display: grid; gap: 0.6rem; color: var(--fg-2); }
 	.mm-foot a { color: var(--fg); }
+	.ig-link { display: inline-flex; align-items: center; gap: 0.45rem; }
+	.ig-link :global(svg) { flex: none; color: var(--accent); }
 	.mm-status { display: inline-flex; align-items: center; gap: 0.5rem; }
 	.mm-status i { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--fg-3); }
 
