@@ -21,8 +21,7 @@ export const site = {
 		keyword: 'WEBSITE',
 	},
 
-	// TODO: replace with the real email address.
-	email: 'hello@pixelweb.digital',
+	email: 'pixelweb.digi@gmail.com',
 
 	// TODO: replace with the real WhatsApp number, digits only with country code (e.g. 919876543210).
 	whatsapp: '',
