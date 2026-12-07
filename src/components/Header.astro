@@ -73,9 +73,6 @@ const commands = [
 		</nav>
 
 		<div class="right">
-			<span class="chip note" data-availability data-avail-style="short" data-tz={site.timeZone} data-days={site.hours.days.join(',')} data-open={site.hours.open} data-close={site.hours.close}>
-				<i aria-hidden="true"></i><span data-avail-text>available</span>
-			</span>
 			<button type="button" class="cmdk-btn" data-cmdk-open aria-label="Open quick search (Ctrl K)" title="Quick search (Ctrl K)">
 				<Icon name="search" size={18} /><kbd>⌘K</kbd>
 			</button>
@@ -414,9 +411,7 @@ const commands = [
 	.right { display: flex; align-items: center; gap: 0.6rem; flex: none; }
 	/* Nothing on the right side may wrap onto two lines; items hide at smaller widths instead (see media queries). */
 	.right > * { flex: none; white-space: nowrap; }
-	.chip { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.65rem; border: 1px solid var(--line); border-radius: 999px; color: var(--fg-2); white-space: nowrap; }
-	.chip i { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--fg-3); }
-	.chip.is-open i, .mm-status.is-open i { background: var(--accent); animation: chip-ping 1.6s infinite; }
+	.mm-status.is-open i { background: var(--accent); animation: chip-ping 1.6s infinite; }
 	@keyframes chip-ping { 0% { box-shadow: 0 0 0 0 rgb(163 230 53 / 0.6); } 70%, 100% { box-shadow: 0 0 0 6px rgb(163 230 53 / 0); } }
 	.cmdk-btn { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.4rem; padding: 0 0.7rem; border: 1px solid var(--line); background: transparent; color: var(--fg-2); border-radius: 0.6rem; cursor: pointer; font: inherit; transition: border-color 0.2s, color 0.2s; }
 	.cmdk-btn:hover { border-color: var(--fg-3); color: var(--fg); }
@@ -465,7 +460,6 @@ const commands = [
 	/* Sticky phone call to action */
 	.m-cta { display: none; }
 
-	@media (max-width: 1240px) { .chip { display: none; } }
 	@media (max-width: 1080px) { .cmdk-btn kbd { display: none; } .nlink { padding-inline: 0.6rem; } }
 	@media (max-width: 860px) {
 		.desk-nav, .nav-cta, .cmdk-btn { display: none; }
